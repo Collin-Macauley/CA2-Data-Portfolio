@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<!--Set start theme to dark -->
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collin Macauley — Software Engineer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+ 
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Css after Bs so no overrides -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav class="navbar navbar-expand-lg sticky-top site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">Collin Macauley</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+              aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#interests">Interests</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="form-check form-switch ms-lg-4 my-3 my-lg-0">
+          <input class="form-check-input" type="checkbox" role="switch" id="theme">
+          <label class="form-check-label" for="theme">Light mode</label>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- Banner -->
+    <section id="home" class="hero">
+      <div class="row align-items-center g-4">
+        <div class="col-md-8">
+          <p class="intro">Hi, I'm</p>
+          <h1>Collin Macauley</h1>
+          <p class="lead">Software engineer graduating in 2027. I build web apps with React, TypeScript and Python.</p>
+          <div class="button-row">
+            <a href="#contact" class="btn-accent">Contact me</a>
+            <!-- Link to my College github and my LinkedIn -->
+            <a href="https://www.linkedin.com/in/collin-mac/" class="btn-accent" target="_blank" rel="noopener">
+              <i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn<span class="visually-hidden"> (opens in a new tab)</span> <!-- for screen readers -->
+            </a>
+            <a href="https://github.com/Collin-Macauley" class="btn-accent" target="_blank" rel="noopener">
+              <i class="bi bi-github" aria-hidden="true"></i> GitHub<span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4 text-center">
+          <img src="images/linkdinpfp.jpg" alt="Photo of Collin Macauley" class="profile-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- About me -->
+    <section id="about">
+      <h2>About</h2>
+      <p class="about-text">Software development student graduating in 2027 with a Rapid7 software engineering internship and freelance web development experience (React, TypeScript, Python). Seeking graduate software engineer roles.</p>
+       <p class="about-text">Currently taking my final year at TUD tallaght campus as a Computer Science student. Very passionate about creating well designed applications and infrastructure.</p>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <ol class="timeline">
+        <li class="timeline-item">
+          <p class="date">Jan 2026 – Aug 2026</p>
+          <h3>Fullstack Software Engineer Intern · Rapid7</h3>
+          <p class="place">Dublin, Ireland</p>
+          <ul>
+            <li>Owned the migration of a component in Rapid7's in-house React library as part of a React 19 upgrade, modernising the only largely outdated library among those in use; now live in production.</li>
+            <li>Planned the migration as sprint-sized tickets and presented the technical plan to the team for feedback, then implemented it in React and TypeScript.</li>
+            <li>Built client-side product features using React, TypeScript, and JavaScript, presenting completed work at bi-weekly office-wide Sprint Demos.</li>
+            <li>Resolved customer-facing bugs across multiple repositories; shipped and reviewed code via GitHub and Jenkins.</li>
+            <li>Used AI coding assistants, reviewing every suggestion to fully understand and maintain all code shipped.</li>
+          </ul>
+        </li>
+
+        <li class="timeline-item">
+          <p class="date">Sep 2023 – Mar 2025</p>
+          <h3>Freelance Web Developer · Self-Employed</h3>
+          <p class="place">Kildare, Ireland</p>
+          <ul>
+            <li>Designed and deployed 4+ client websites, improving engagement by up to 20%.</li>
+            <li>Fixed technical issues for a 35% performance gain; managed full project life cycles with 90%+ client satisfaction.</li>
+          </ul>
+        </li>
+
+        <li class="timeline-item">
+          <p class="date">Aug 2024 – Mar 2025</p>
+          <h3>Computer Science Tutor · TUD Peer Tutoring Program</h3>
+          <p class="place">Dublin, Ireland</p>
+          <ul>
+            <li>Led weekly sessions for up to 10 first-year students in programming, web and databases; grades up 15%.</li>
+          </ul>
+        </li>
+
+        <li class="timeline-item">
+          <p class="date">May 2024 – Present</p>
+          <h3>PC Builder &amp; Repair Technician · Private Business</h3>
+          <p class="place">Kildare, Ireland</p>
+          <ul>
+            <li>Build and repair PCs, diagnosing software and storage faults behind crashes and failed boots; 95%+ satisfaction.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Projects -->
+    <!-- list of a few projs -->
+    <section id="projects">
+      <h2>Projects</h2>
+    <p class="about-text">Here are some of my projects Ive worked on, more to be added soon once I migrate them over. You can see more about each
+        project by clicking on the view more button.
+    </p>
+      <ul class="row g-4 list-unstyled">
+        <li class="col-md-6 col-lg-4">
+          <article class="project">
+            <p class="date">Oct 2026 – May 2027</p>
+            <h3>Industry Project with IBM</h3>
+            <p class="place">Course-integrated industry project</p>
+            <p>Selected for a limited-place project with IBM, working on a real-world industry brief.</p>
+            <!-- IBM pop up -->
+            <button type="button" class="btn-accent card-button" data-bs-toggle="modal" data-bs-target="#project-modal"
+                    data-github="#">
+              View more<span class="visually-hidden"> about Industry Project with IBM</span>
+            </button>
+
+            <!-- My projects + pop out modal for more info -->
+            <template>
+              
+              <img src="images/ibm.png" alt="Screenshot of the IBM industry project" class="modal-img">
+              <h3>About the project</h3>
+              <p>Selected for a limited-place project with IBM, working on a real-world industry brief.</p>
+              <h3>Features</h3>
+              <ul>
+                <li>Main features to be released later</li>
+              </ul>
+            </template>
+          </article>
+        </li>
+        <li class="col-md-6 col-lg-4">
+          <article class="project">
+            <p class="date">Jan 2025 – May 2025</p>
+            <h3>Django Shoe Store</h3>
+            <p class="place">Django, Python, SQLite, HTML, CSS, JavaScript</p>
+            <p>A full-stack e-commerce shoe store with a cart, checkout and admin dashboard.</p>
+            <button type="button" class="btn-accent card-button" data-bs-toggle="modal" data-bs-target="#project-modal"
+                    data-github="https://github.com/Collin-Macauley/Online-Shoe-Store-1">
+              View more<span class="visually-hidden"> about Django Shoe Store</span>
+            </button>
+
+            <!-- Details shown in the pop-up -->
+            <template>
+              <img src="images/shoestore.png" alt="Screenshot of the Django Shoe Store home page" class="modal-img">
+              <h3>About the project</h3>
+              <p>A full-stack e-commerce app for selling shoes, built with Django and deployed using PythonAnywhere.</p>
+              <h3>Features</h3>
+              <ul>
+                <li>Product listings</li>
+                <li>Shopping cart and checkout</li>
+                <li>User authentication</li>
+                <li>Admin dashboard for inventory and orders</li>
+              </ul>
+            </template>
+          </article>
+        </li>
+        <li class="col-md-6 col-lg-4">
+          <article class="project">
+            <p class="date">November 2026 – December 2026</p>
+            <h3>NeoW Asteroid tracker</h3>
+            <p class="place">Blazor web application with bootstrap</p>
+            <!-- Blazor proj  -->
+            <button type="button" class="btn-accent card-button" data-bs-toggle="modal" data-bs-target="#project-modal"
+                    data-github="https://github.com/Collin-Macauley/CA3-SWA">
+              View more<span class="visually-hidden"> about NeoW Asteroid tracker</span>
+            </button>
+            <template>
+                <!--Neow modal -->
+              <img src="images/NeoW.png" alt="Screenshot of the NeoW Asteroid tracker" class="modal-img">
+              <h3>About the project</h3>
+              <p>A Blazor web application for tracking NEO (Near-Earth Object) asteroids, built with Bootstrap for styling.</p>
+              <h3>Features</h3>
+              <ul>
+                <li>Summary stats: total, potentially hazardous, closest pass, largest</li>
+                <li>Table with sorting, a hazardous-only filter and paging</li>
+                <li>Size comparison: click an asteroid to see it drawn to scale next to a landmark</li>
+                <li>Input validation</li>
+              </ul>
+              <h3>What I learned</h3>
+              <p>How to use an API to fetch and display data in a Blazor application.</p>
+            </template>
+          </article>
+        </li>
+        </ul>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2>Education</h2>
+
+      <article class="row entry">
+        <div class="col-md-3">
+          <p class="date">Sep 2023 – May 2027</p>
+          <p class="place">Dublin, Ireland</p>
+        </div>
+        <div class="col-md-9">
+          <h3>BSc in Computing with Software Development (Hons, Level 8)</h3>
+          <p class="place">Technological University Dublin – Tallaght</p>
+          <p>Coursework: Data Structures &amp; Algorithms, Algorithmic Analysis, Software Development, Databases, Web Design</p>
+        </div>
+      </article>
+
+      <article class="row entry">
+        <div class="col-md-3">
+          <p class="date">Sep 2022 – May 2023</p>
+          <p class="place">Dublin, Ireland</p>
+        </div>
+        <div class="col-md-9">
+          <h3>Certificate in Computer Science (QQI Level 5)</h3>
+          <p class="place">Blackrock College of Further Education</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Achievements & Certifications -->
+    <section id="achievements">
+      <h2>Achievements &amp; Certifications</h2>
+      <article class="row entry">
+        <div class="col-md-3">
+          <p class="date">Oct 2025</p>
+        </div>
+        <div class="col-md-9">
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <h3>Tallaght University Health Hackathon · Best use of Technology</h3>
+              <p>Worked in a team of 4 to create solution for patients who could not use call bells; won among 26+ teams for technical execution and presentation.</p>
+            </div>
+            <div class="col-lg-5">
+              <img src="images/2025tuh.jpg" alt="Our team of 4 with the Best use of Technology award" class="achievement-img">
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="row entry">
+        <div class="col-md-3">
+          <p class="date">Oct 2024</p>
+        </div>
+        <div class="col-md-9">
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <h3>Tallaght University Health Hackathon · Most Innovative Solution</h3>
+              <p>Worked in a team of 4 on a solution for patients with bleeding disorders; won among 15+ teams (100+ people) for technical execution and presentation.</p>
+            </div>
+            <div class="col-lg-5">
+              <img src="images/2024tuh.jpg" alt="Our team of 4 with the Most Innovative Solution award and college professor" class="achievement-img">
+            </div>
+          </div>
+        </div>
+      </article>
+
+ 
+
+      <article class="row entry">
+        <div class="col-md-3">
+          <p class="date">2022 – 2023</p>
+        </div>
+        <div class="col-md-9">
+          <h3>Certifications</h3>
+          <ul>
+            <li>100 Days of Code: Python Bootcamp (Udemy)</li>
+            <li>Full Stack Web Development Bootcamp</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="tags">
+        <li>TypeScript</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Java</li>
+        <li>C++</li>
+        <li>SQL</li>
+        <li>HTML/CSS</li>
+        <li>React</li>
+        <li>Django</li>
+        <li>Git</li>
+        <li>Jenkins</li>
+        <li>AI-assisted development</li>
+        <li>C#</li>
+        <li>Machine Learning</li>
+      </ul>
+    </section>
+
+    <!-- Interests -->
+    <section id="interests">
+      <h2>Interests</h2>
+      <ul class="tags">
+        <li>Game development</li>
+        <li>Bouldering</li>
+        <li>Running</li>
+        <li>Puzzles</li>
+      </ul>
+
+      <!-- Hobby showcase -->
+      <h3 class="hobby-title">Bouldering</h3>
+      <p class="about-text">Rock climbing is my all time favourite hobby that has really changed my life by challenging me and forcing me to push myself, which has carrdied over to how I work dail
+        .</p>
+      <p></p> here is a few videos of my favourite climbs!!
+
+      <section class="video-carousel" aria-label="Bouldering videos">
+        <div class="carousel-stage">
+          <figure class="video-slide is-active">
+            <video controls preload="metadata" poster="images/video-poster.svg">
+              <source src="videos/climbing1.mov" type="video/quicktime">
+              Your browser doesn't support video.
+            </video>
+            <figcaption><strong>Video 1:</strong> Video of me climbing an orange overhand route with a big jump start.</figcaption>
+          </figure>
+          <figure class="video-slide is-next">
+            <video controls preload="metadata" poster="images/video-poster.svg">
+              <source src="videos/climbing2.mov" type="video/quicktime">
+              Your browser doesn't support video.
+            </video>
+            <figcaption><strong>Video 2:</strong> Video of me climbing a red overhang route graded v7.</figcaption>
+          </figure>
+          <figure class="video-slide is-prev">
+            <video controls preload="metadata" poster="images/video-poster.svg">
+              <source src="videos/climbing3.mov" type="video/quicktime">
+              Your browser doesn't support video.
+            </video>
+            <figcaption><strong>Video 3:</strong> Video of me climbing an yellow overhang route graded v7.</figcaption>
+          </figure>
+        </div>
+
+        <div class="carousel-nav">
+          <button class="btn-accent" type="button" id="prev-video">
+            ← Previous<span class="visually-hidden"> video</span>
+          </button>
+          <p class="slide-count" aria-live="polite">Video 1 of 3</p>
+          <button class="btn-accent" type="button" id="next-video">
+            Next<span class="visually-hidden"> video</span> →
+          </button>
+        </div>
+      </section>
+    </section>
+
+    <!-- Contact -->
+    <!-- Will be added later when I set my inbox up properly -->
+    <section id="contact">
+      <h2>Contact me</h2>
+      <p class="about-text">Have a role or project in mind? Reach out!</p>
+
+      <form class="contact-form" action="#" method="POST">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" id="name" name="name" class="form-control" autocomplete="name" required>
+          </div>
+          <div class="col-md-6">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" name="email" class="form-control" autocomplete="email" required>
+          </div>
+          <div class="col-12">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn-accent">Send message</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Project pop-up with JS -->
+  <!-- Unique pop up for each project listed so I can add more later and keep it one page -->
+  <div class="modal fade" id="project-modal" tabindex="-1" aria-labelledby="project-modal-title">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content project-modal">
+        <div class="modal-header">
+          <h2 class="modal-title" id="project-modal-title">Project</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body"></div>
+        <div class="modal-footer">
+            <!--Blank link so it doesnt break-->>
+          <a href="#" class="btn-accent modal-github" target="_blank" rel="noopener">
+            <i class="bi bi-github" aria-hidden="true"></i> View on GitHub<span class="visually-hidden"> (opens in a new tab)</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; Collin Macauley - 2026</p>
+    </div>
+  </footer>
+
+  <!-- js + bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
